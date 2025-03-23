@@ -1,3 +1,4 @@
+/* rotates through annoucments on homepage*/
 const announcementList = [
     "March 7: Due to a moose union dispute, all roadside salt licks have been temporarily suspended.",
     "March 14: Missoula announces “Bring Your Bear to Work Day.” Participation optional but spiritually encouraged.",
@@ -33,3 +34,15 @@ setInterval(() => {
     
     
 }, 8000);
+
+/* produces an alert when email feilds do not match*/
+const form = document.getElementById("contactUs");
+const email = document.getElementById("email");
+const verifyEmail = document.getElementById("verifyEmail");
+
+form.addEventListener("submit", ()=>{
+    if(email.value !== verifyEmail.value){
+        alert("Emails do not match. Please double-check input.")
+        event.preventDefault()
+    }
+})
