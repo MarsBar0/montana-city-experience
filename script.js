@@ -9,7 +9,8 @@ const announcementList = [
     "As of February 24, please refrain from trading gossip for firewood at any county offices. <br>We no longer accept “thirdhand hearsay” as legal tender.",
     "March 20: Due to an incident involving jam, a raccoon, and a city council member, all pancake festivals are on hold. <br>Further syrup gatherings must be pre-approved. We apologize for the inconvenience",
     "TODAY: Lost & Found at the Capitol now includes<br> one boot(left), seventeen acorns, and what may be a haunted harmonica.<br>Claimants must pass a local knowledge and wizardry quiz.",
-    "As of sunrise, gravity will be regionally optional.<br> The Department of Atmospheric Rooting recommends wearing weighted flannel and avoiding sarcastic thoughts near ravines. A public meeting will be held in a barn that doesn't technically exist. Bring your own thermos."
+    "As of sunrise, gravity will be regionally optional.<br> The Department of Atmospheric Rooting recommends wearing weighted flannel and avoiding sarcastic thoughts near ravines. A public meeting will be held in a barn that doesn't technically exist. Bring your own thermos.",
+    "Please DO NOT forget according to Municipal Code §47.12.9-b:<br> No person shall attempt to saddle, ride, or spiritually commune with a registered incorporeal steed on municipal land between 2:00 and 4:30am"
 ];
 let current = 0;
 const aImplement = document.getElementById("AnnouncementBox");
